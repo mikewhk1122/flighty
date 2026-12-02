@@ -3603,5 +3603,21 @@
     "loggedBy": "Automated check (SerpApi)",
     "loggedAt": "2026-12-01T03:47:06.870Z",
     "note": "Cheapest: EVA Air, 1 stop, ~25h45m. Best <=8h: Greater Bay Airlines, nonstop, ~4h45m. Cheapest nonstop: Greater Bay Airlines, nonstop, ~4h45m. Cathay: CX 580 09:10, nonstop, ~4h40m."
+  },
+  "2026-12-02T04:20:08.262Z": {
+    "cheapest": 3817,
+    "reasonable": 5201,
+    "nonstop": 5201,
+    "cathay": 13648,
+    "level": "typical",
+    "typicalRange": [
+      3000,
+      3850
+    ],
+    "currency": "HKD",
+    "source": "auto",
+    "loggedBy": "Automated check (SerpApi)",
+    "loggedAt": "2026-12-02T04:20:08.262Z",
+    "note": "Cheapest: EVA Air, 1 stop, ~25h45m. Best <=8h: Greater Bay Airlines, nonstop, ~4h45m. Cheapest nonstop: Greater Bay Airlines, nonstop, ~4h45m. Cathay: CX 580 09:10, nonstop, ~4h40m."
   }
 }
