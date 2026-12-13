@@ -3811,5 +3811,21 @@
     "loggedBy": "Automated check (SerpApi)",
     "loggedAt": "2026-12-12T10:05:35.970Z",
     "note": "Cheapest: Jetstar, 1 stop, ~17h40m. Best <=8h: Greater Bay Airlines, nonstop, ~4h45m. Cheapest nonstop: Greater Bay Airlines, nonstop, ~4h45m. Cathay: CX 580 09:10, nonstop, ~4h40m."
+  },
+  "2026-12-13T05:10:37.251Z": {
+    "cheapest": 3700,
+    "reasonable": 4797,
+    "nonstop": 4797,
+    "cathay": 12298,
+    "level": "typical",
+    "typicalRange": [
+      3000,
+      4100
+    ],
+    "currency": "HKD",
+    "source": "auto",
+    "loggedBy": "Automated check (SerpApi)",
+    "loggedAt": "2026-12-13T05:10:37.251Z",
+    "note": "Cheapest: Jetstar, 1 stop, ~17h40m. Best <=8h: Greater Bay Airlines, nonstop, ~4h45m. Cheapest nonstop: Greater Bay Airlines, nonstop, ~4h45m. Cathay: CX 580 09:10, nonstop, ~4h40m."
   }
 }
