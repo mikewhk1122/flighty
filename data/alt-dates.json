@@ -472,6 +472,19 @@
           4100
         ],
         "note": "Cheapest: Jetstar, 1 stop, ~8h05m. Best <=8h: ANA/Air Do, 1 stop, ~7h05m. Cheapest nonstop: Greater Bay Airlines, nonstop, ~4h45m. Cathay: CX 580 09:10, nonstop, ~4h40m."
+      },
+      {
+        "checkedAt": "2026-12-15T14:38:27.713Z",
+        "cheapest": 4001,
+        "reasonable": 5397,
+        "nonstop": 5397,
+        "cathay": 13478,
+        "level": "typical",
+        "typicalRange": [
+          3100,
+          4100
+        ],
+        "note": "Cheapest: Jetstar, 1 stop, ~8h05m. Best <=8h: Greater Bay Airlines, nonstop, ~4h45m. Cheapest nonstop: Greater Bay Airlines, nonstop, ~4h45m. Cathay: CX 580 09:10, nonstop, ~4h40m."
       }
     ]
   },
