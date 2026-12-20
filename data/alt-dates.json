@@ -984,6 +984,19 @@
           3600
         ],
         "note": "Cheapest: Jetstar, 1 stop, ~8h05m. Best <=8h: Hong Kong Airlines, nonstop, ~4h50m. Cheapest nonstop: Hong Kong Airlines, nonstop, ~4h50m. Cathay: CX 580 09:10, nonstop, ~4h40m."
+      },
+      {
+        "checkedAt": "2026-12-20T13:13:39.451Z",
+        "cheapest": 3571,
+        "reasonable": 4295,
+        "nonstop": 4295,
+        "cathay": 12297,
+        "level": "typical",
+        "typicalRange": [
+          2950,
+          3600
+        ],
+        "note": "Cheapest: Jetstar, 1 stop, ~8h05m. Best <=8h: Hong Kong Airlines, nonstop, ~4h50m. Cheapest nonstop: Hong Kong Airlines, nonstop, ~4h50m. Cathay: CX 586 12:20, nonstop, ~4h30m."
       }
     ]
   }
