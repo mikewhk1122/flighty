@@ -4281,5 +4281,21 @@
     "loggedBy": "Automated check (SerpApi)",
     "loggedAt": "2026-12-25T19:17:01.948Z",
     "note": "Cheapest: EVA Air, 1 stop, ~12h50m. Best <=8h: ANA/Air Do, 1 stop, ~7h15m. Cheapest nonstop: Cathay Pacific, nonstop, ~4h40m. Cathay: CX 580 09:10, nonstop, ~4h40m."
+  },
+  "2026-12-26T07:12:24.087Z": {
+    "cheapest": 3099,
+    "reasonable": 5059,
+    "nonstop": 5059,
+    "cathay": 12537,
+    "level": "low",
+    "typicalRange": [
+      3100,
+      4200
+    ],
+    "currency": "HKD",
+    "source": "auto",
+    "loggedBy": "Automated check (SerpApi)",
+    "loggedAt": "2026-12-26T07:12:24.087Z",
+    "note": "Cheapest: EVA Air, 1 stop, ~12h50m. Best <=8h: Hong Kong Airlines, nonstop, ~4h50m. Cheapest nonstop: Hong Kong Airlines, nonstop, ~4h50m. Cathay: CX 580 09:10, nonstop, ~4h40m."
   }
 }
